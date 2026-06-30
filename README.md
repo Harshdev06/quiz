@@ -2,7 +2,7 @@ Quiz
 
 A simple quiz website made with HTML, CSS, and JavaScript. Pick a subject and answer 10 random questions with a timer.
 
-Live: https://harshdev06.github.io/quiz-trivia-game/
+Live: https://harshdev06.github.io/quiz/
 
 Subjects
 
